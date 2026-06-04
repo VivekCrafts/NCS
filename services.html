@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Our Services — Next Career Steps</title>
+<meta name="description" content="Explore our Germany education services — Ausbildung, Bachelors, and Masters for Indian students."/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.svc-big{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-bottom:20px;display:grid;grid-template-columns:1fr;transition:box-shadow .25s;}
+.svc-big:hover{box-shadow:0 20px 60px rgba(15,15,14,.1);}
+@media(min-width:700px){.svc-big{grid-template-columns:1fr 1fr;}.svc-big:nth-child(even) .svc-big-visual{order:2;}.svc-big:nth-child(even) .svc-big-content{order:1;}}
+.svc-big-visual{min-height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 24px;color:#fff;}
+@media(min-width:768px){.svc-big-visual{min-height:280px;}}
+.svc-big-visual .v-num{font-family:'Fraunces',serif;font-size:clamp(3rem,8vw,5rem);font-weight:300;line-height:1;letter-spacing:-.02em;}
+.svc-big-visual .v-word{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:clamp(1.3rem,3vw,1.8rem);margin-top:8px;opacity:.92;letter-spacing:-.01em;}
+.svc-big-visual .v-line{width:48px;height:1px;background:rgba(255,255,255,.5);margin:14px 0;}
+.svc-big-content{padding:28px 24px;}
+@media(min-width:768px){.svc-big-content{padding:40px 36px;}}
+.svc-big-content h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,1.8rem);font-weight:300;letter-spacing:-.02em;margin-bottom:10px;line-height:1.2;}
+.svc-big-content h2 em{font-style:italic;color:var(--green);}
+.svc-big-content p{font-size:.88rem;color:var(--muted);line-height:1.7;margin-bottom:16px;}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px;}
+.chip{font-size:.7rem;font-weight:600;background:var(--green-light);color:var(--green);padding:3px 10px;border-radius:50px;}
+.c1{background:linear-gradient(135deg,#2A6049,#1a3d2e);}
+.c2{background:linear-gradient(135deg,#1a2e4a,#0f1e30);}
+.c3{background:linear-gradient(135deg,#2c2c3e,#1a1a28);}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo"><img src="logo.png" alt="Next Career Steps"><span class="nav-logo-text">Next<span>Career Steps</span></span></a>
+  <ul class="nav-menu">
+    <li><a href="index.html">Home</a></li>
+    <li>
+      <a href="services.html" class="active">Services <span class="nav-arrow">▾</span></a>
+      <div class="nav-drop">
+        <a href="ausbildung.html"><span class="dd-icon">🔧</span>Ausbildung in Germany</a>
+        <a href="bachelors.html"><span class="dd-icon">🎓</span>Bachelors in Germany</a>
+        <a href="masters.html"><span class="dd-icon">📚</span>Masters in Germany</a>
+      </div>
+    </li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="btn btn-green nav-cta" style="font-size:.82rem;padding:9px 20px;">Free Consultation</a>
+  <button class="nav-burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <div class="mm-section">Services</div>
+  <div class="mm-sub">
+    <a href="ausbildung.html">Ausbildung in Germany</a>
+    <a href="bachelors.html">Bachelors in Germany</a>
+    <a href="masters.html">Masters in Germany</a>
+  </div>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-cta"><a href="contact.html" class="btn btn-green" style="flex:1;justify-content:center;">Book Free Consultation</a></div>
+</div>
+
+<div class="page-hdr">
+  <div class="label label-green">What We Offer</div>
+  <h1>Choose your <em>Germany</em> pathway</h1>
+  <p>Whether you're a school leaver, a graduate, or a working professional — we have a service designed for your exact situation and goals.</p>
+</div>
+
+<div class="container" style="padding-bottom:80px;">
+  <a href="ausbildung.html" class="svc-big reveal" style="text-decoration:none;color:inherit;display:grid;">
+    <div class="svc-big-visual c1">
+      <div class="v-num">01</div>
+      <div class="v-line"></div>
+      <div class="v-word">Ausbildung</div>
+    </div>
+    <div class="svc-big-content">
+      <div class="label">Vocational Training</div>
+      <h2>Ausbildung in <em>Germany</em></h2>
+      <p>Germany's world-famous dual vocational training. Earn €600–€1,000/month while training with leading German companies. No tuition fees, practical skills, and a direct route into the German job market — no university degree needed.</p>
+      <div class="chips"><span class="chip">Earn While You Learn</span><span class="chip">2–3.5 Years</span><span class="chip">Company Sponsored</span><span class="chip">No Degree Required</span></div>
+      <span class="btn btn-green">Explore Ausbildung →</span>
+    </div>
+  </a>
+
+  <a href="bachelors.html" class="svc-big reveal" style="text-decoration:none;color:inherit;display:grid;">
+    <div class="svc-big-visual c2">
+      <div class="v-num">02</div>
+      <div class="v-line"></div>
+      <div class="v-word">Bachelors</div>
+    </div>
+    <div class="svc-big-content">
+      <div class="label">Undergraduate Degree</div>
+      <h2>Bachelors in <em>Germany</em></h2>
+      <p>Pursue a world-class bachelor's degree at almost zero tuition fees. Germany's public universities are among the best globally, offering 3–4 year programs across engineering, business, sciences, and the arts.</p>
+      <div class="chips"><span class="chip">€0 Tuition</span><span class="chip">3–4 Years</span><span class="chip">400+ Universities</span><span class="chip">English & German Programs</span></div>
+      <span class="btn btn-green">Explore Bachelors →</span>
+    </div>
+  </a>
+
+  <a href="masters.html" class="svc-big reveal" style="text-decoration:none;color:inherit;display:grid;">
+    <div class="svc-big-visual c3">
+      <div class="v-num">03</div>
+      <div class="v-line"></div>
+      <div class="v-word">Masters</div>
+    </div>
+    <div class="svc-big-content">
+      <div class="label">Postgraduate Degree</div>
+      <h2>Masters in <em>Germany</em></h2>
+      <p>Germany is the #1 destination for Indian master's students. Over 1,600 English-taught programs, almost zero tuition fees, an excellent job market, and one of the clearest paths to permanent residency in Europe.</p>
+      <div class="chips"><span class="chip">1,600+ English Programs</span><span class="chip">2 Years</span><span class="chip">18mo Post-Study Visa</span><span class="chip">PR Pathway</span></div>
+      <span class="btn btn-green">Explore Masters →</span>
+    </div>
+  </a>
+
+</div>
+
+<div class="cta-banner reveal">
+  <h2>Not sure which pathway is right for you?</h2>
+  <p>Book a free consultation and we'll help you figure out the best route based on your background, goals, and budget.</p>
+  <a href="contact.html" class="btn btn-white">Book Free Consultation →</a>
+</div>
+
+<footer>
+  <div class="footer-grid container" style="max-width:1200px;">
+    <div><div class="footer-brand-logo"><img src="logo.png" alt="">Next<span>Career Steps</span></div><p class="footer-tagline">Helping Indian students build global careers through quality education in Germany.</p></div>
+    <div class="footer-col"><h4>Services</h4><a href="ausbildung.html">Ausbildung in Germany</a><a href="bachelors.html">Bachelors in Germany</a><a href="masters.html">Masters in Germany</a></div>
+    <div class="footer-col"><h4>Company</h4><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="contact.html">Free Consultation</a></div>
+  </div>
+  <div class="container footer-bottom" style="max-width:1200px;"><span>© 2026 Next Career Steps. All rights reserved.</span><span>Made with care for Indian students</span></div>
+</footer>
+<script src="shared.js"></script>
+</body>
+</html>

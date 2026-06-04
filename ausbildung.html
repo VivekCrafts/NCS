@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ausbildung in Germany — Next Career Steps</title>
+<meta name="description" content="Complete guide to Ausbildung (vocational training) in Germany for Indian students — earn €600–€1,000/month while learning a trade with top German companies."/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+/* Trade table — replaces repetitive trade cards */
+.trades-table{width:100%;border-collapse:collapse;margin-top:20px;}
+.trades-table thead tr{background:var(--green);color:#fff;}
+.trades-table thead th{padding:13px 16px;text-align:left;font-size:.8rem;font-weight:600;letter-spacing:.04em;}
+.trades-table tbody tr{border-bottom:1px solid var(--line);transition:background .15s;}
+.trades-table tbody tr:hover{background:var(--green-light);}
+.trades-table tbody tr:last-child{border-bottom:none;}
+.trades-table td{padding:13px 16px;font-size:.85rem;color:var(--muted);}
+.trades-table td:first-child{font-weight:600;color:var(--ink);}
+.trades-table td .stipend{color:var(--green);font-weight:600;}
+@media(max-width:600px){
+  .trades-table thead{display:none;}
+  .trades-table tbody tr{display:block;padding:14px 0;border-bottom:1px solid var(--line);}
+  .trades-table td{display:block;padding:3px 0;border:none;}
+  .trades-table td::before{content:attr(data-label)': ';font-weight:600;color:var(--ink);font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;}
+}
+
+/* Benefits — split layout instead of grid of boxes */
+.benefits-split{display:grid;grid-template-columns:1fr;gap:0;}
+@media(min-width:768px){.benefits-split{grid-template-columns:1fr 1fr;gap:0;}}
+.benefit-row{display:flex;gap:20px;padding:24px 0;border-bottom:1px solid var(--line);align-items:flex-start;}
+.benefit-row:last-child{border-bottom:none;}
+.benefit-num{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:300;color:var(--green-light);width:36px;flex-shrink:0;line-height:1;}
+.benefit-body h4{font-size:.95rem;font-weight:600;margin-bottom:5px;}
+.benefit-body p{font-size:.84rem;color:var(--muted);line-height:1.65;}
+
+/* Dual system — horizontal split, not two boxes */
+.dual-system{background:var(--ink);border-radius:20px;overflow:hidden;display:grid;grid-template-columns:1fr;margin-top:20px;}
+@media(min-width:640px){.dual-system{grid-template-columns:1fr 1fr;}}
+.dual-half{padding:32px 28px;}
+.dual-half:first-child{border-bottom:1px solid rgba(255,255,255,.08);}
+@media(min-width:640px){.dual-half:first-child{border-bottom:none;border-right:1px solid rgba(255,255,255,.08);}}
+.dual-half h3{font-size:1rem;font-weight:600;color:#fff;margin-bottom:10px;}
+.dual-half p{font-size:.85rem;color:rgba(255,255,255,.6);line-height:1.7;}
+.dual-tag{display:inline-block;background:rgba(255,255,255,.1);border-radius:50px;padding:3px 12px;font-size:.72rem;font-weight:600;color:rgba(255,255,255,.65);margin-bottom:14px;letter-spacing:.04em;}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo"><img src="logo.png" alt="Next Career Steps"><span class="nav-logo-text">Next<span>Career Steps</span></span></a>
+  <ul class="nav-menu">
+    <li><a href="index.html">Home</a></li>
+    <li>
+      <a href="services.html" class="active">Services <span class="nav-arrow">▾</span></a>
+      <div class="nav-drop">
+        <a href="ausbildung.html" class="active"><span class="dd-icon">🔧</span>Ausbildung in Germany</a>
+        <a href="bachelors.html"><span class="dd-icon">🎓</span>Bachelors in Germany</a>
+        <a href="masters.html"><span class="dd-icon">📚</span>Masters in Germany</a>
+      </div>
+    </li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="btn btn-green nav-cta" style="font-size:.82rem;padding:9px 20px;">Free Consultation</a>
+  <button class="nav-burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <div class="mm-section">Services</div>
+  <div class="mm-sub">
+    <a href="ausbildung.html" class="active">Ausbildung in Germany</a>
+    <a href="bachelors.html">Bachelors in Germany</a>
+    <a href="masters.html">Masters in Germany</a>
+  </div>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-cta"><a href="contact.html" class="btn btn-green" style="flex:1;justify-content:center;">Book Free Consultation</a></div>
+</div>
+
+<!-- HERO -->
+<div class="svc-hero" style="background:linear-gradient(135deg,#2A6049 0%,#1a3d2e 100%);">
+  <div class="svc-hero-inner">
+    <div class="svc-hero-pill">Vocational Training</div>
+    <h1>Ausbildung in <em style="font-style:italic;color:#a8d8bc;">Germany</em></h1>
+    <p>Germany's world-famous dual vocational training system lets you earn a monthly salary of €600–€1,000 while training with top German companies — no university degree needed.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-white">Apply for Ausbildung →</a>
+      <a href="#overview" class="btn btn-ghost">Learn More ↓</a>
+    </div>
+    <div class="svc-hero-stats">
+      <div class="svc-stat"><div class="svc-stat-num">€900</div><div class="svc-stat-label">Avg monthly stipend</div></div>
+      <div class="svc-stat"><div class="svc-stat-num">2–3.5yr</div><div class="svc-stat-label">Program duration</div></div>
+      <div class="svc-stat"><div class="svc-stat-num">60%</div><div class="svc-stat-label">Get hired by same company</div></div>
+      <div class="svc-stat"><div class="svc-stat-num">EU</div><div class="svc-stat-label">Recognised qualification</div></div>
+    </div>
+  </div>
+</div>
+
+<div id="overview" class="container" style="padding-top:60px;padding-bottom:20px;">
+
+  <!-- What is Ausbildung — dark split panel, not boxes -->
+  <div class="reveal" style="margin-bottom:52px;">
+    <div class="label">What is Ausbildung?</div>
+    <h2 class="section-title">Germany's <em>dual training</em> system explained</h2>
+    <p class="section-sub">A 2–3.5 year program splitting your time between a company and a vocational school. You earn a monthly salary and receive an official EU-recognised qualification.</p>
+    <div class="dual-system">
+      <div class="dual-half">
+        <div class="dual-tag">3–4 days / week</div>
+        <h3>Company Training</h3>
+        <p>Work directly at a German company — hands-on skills, real experience, and a monthly training allowance paid from day one. You're employed from the start.</p>
+      </div>
+      <div class="dual-half">
+        <div class="dual-tag">1–2 days / week</div>
+        <h3>Vocational School</h3>
+        <p>Attend a government vocational school for theoretical knowledge. School fees are completely free. National exam at the end grants your official qualification.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Benefits — numbered list layout, not grid of boxes -->
+  <div class="reveal" style="margin-bottom:52px;">
+    <div class="label">Key Benefits</div>
+    <h2 class="section-title">Why Ausbildung works for <em>Indian students</em></h2>
+    <div class="benefits-split">
+      <div>
+        <div class="benefit-row">
+          <div class="benefit-num">01</div>
+          <div class="benefit-body"><h4>Earn While You Learn</h4><p>Receive €600–€1,000/month training allowance from day one — even as a student. Many trainees cover most of their living expenses from their stipend alone.</p></div>
+        </div>
+        <div class="benefit-row">
+          <div class="benefit-num">02</div>
+          <div class="benefit-body"><h4>No Tuition Fees</h4><p>Vocational school is completely free. Your company pays for workplace training. Zero academic fees — unlike the US, UK, or Australia.</p></div>
+        </div>
+        <div class="benefit-row">
+          <div class="benefit-num">03</div>
+          <div class="benefit-body"><h4>Legal Work &amp; Residence</h4><p>You receive an Ausbildung visa — a legal work and residence permit valid for your entire training period.</p></div>
+        </div>
+      </div>
+      <div>
+        <div class="benefit-row">
+          <div class="benefit-num">04</div>
+          <div class="benefit-body"><h4>EU-Recognised Qualification</h4><p>Your German vocational qualification is recognised across all 27 EU countries, giving you career mobility across Europe after graduation.</p></div>
+        </div>
+        <div class="benefit-row">
+          <div class="benefit-num">05</div>
+          <div class="benefit-body"><h4>Direct Job Placement</h4><p>Over 60% of Ausbildung trainees are offered a full-time position by the same company after completing their training.</p></div>
+        </div>
+        <div class="benefit-row">
+          <div class="benefit-num">06</div>
+          <div class="benefit-body"><h4>Path to Permanent Residency</h4><p>Complete Ausbildung, work for a few years, and apply for permanent residency through the skilled worker immigration route.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Trades — table layout for clarity and variety -->
+  <div class="reveal" style="margin-bottom:52px;">
+    <div class="label">Popular Trades</div>
+    <h2 class="section-title">Top Ausbildung fields for <em>Indian students</em></h2>
+    <p class="section-sub">The most in-demand trades with the highest number of positions available for international applicants.</p>
+    <div style="overflow-x:auto;">
+      <table class="trades-table">
+        <thead>
+          <tr>
+            <th>Trade / Field</th>
+            <th>Monthly Stipend</th>
+            <th>Duration</th>
+            <th>German Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Trade">Electrical Engineering</td><td data-label="Stipend"><span class="stipend">€800–€1,000/mo</span></td><td data-label="Duration">3 years</td><td data-label="German">B1–B2</td></tr>
+          <tr><td data-label="Trade">Mechatronics</td><td data-label="Stipend"><span class="stipend">€750–€950/mo</span></td><td data-label="Duration">3.5 years</td><td data-label="German">B1–B2</td></tr>
+          <tr><td data-label="Trade">Nursing &amp; Healthcare</td><td data-label="Stipend"><span class="stipend">€1,000–€1,200/mo</span></td><td data-label="Duration">3 years</td><td data-label="German">B1</td></tr>
+          <tr><td data-label="Trade">IT Systems Integration</td><td data-label="Stipend"><span class="stipend">€850–€1,050/mo</span></td><td data-label="Duration">3 years</td><td data-label="German">B2</td></tr>
+          <tr><td data-label="Trade">Automotive Mechatronics</td><td data-label="Stipend"><span class="stipend">€750–€950/mo</span></td><td data-label="Duration">3.5 years</td><td data-label="German">B1–B2</td></tr>
+          <tr><td data-label="Trade">Construction &amp; Civil</td><td data-label="Stipend"><span class="stipend">€700–€900/mo</span></td><td data-label="Duration">3 years</td><td data-label="German">B1</td></tr>
+          <tr><td data-label="Trade">Hotel &amp; Hospitality</td><td data-label="Stipend"><span class="stipend">€600–€800/mo</span></td><td data-label="Duration">2–3 years</td><td data-label="German">A2–B1</td></tr>
+          <tr><td data-label="Trade">Logistics &amp; Warehouse</td><td data-label="Stipend"><span class="stipend">€650–€850/mo</span></td><td data-label="Duration">2 years</td><td data-label="German">B1</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="reveal" style="margin-bottom:52px;">
+    <div class="label">Eligibility</div>
+    <h2 class="section-title">Who can apply for <em>Ausbildung</em>?</h2>
+    <div class="grid-2">
+      <div class="info-block"><h3>Basic Requirements</h3><ul><li>Minimum 10th or 12th grade completion (trade-dependent)</li><li>Basic German language skills — A2 to B1 level required</li><li>Age: typically 18–30 years (some companies flexible)</li><li>Clean background — no serious criminal record</li><li>Motivation letter and CV in German format</li></ul></div>
+      <div class="info-block"><h3>German Language Levels</h3><p style="margin-bottom:12px;">German is essential — vocational school is conducted entirely in German and you'll work in a German environment daily.</p><ul><li>A2 — minimum for some nursing and hospitality roles</li><li>B1 — recommended for most trades</li><li>B2 — required for IT and technical trades</li><li>Goethe Institut and Telc certificates accepted</li></ul></div>
+    </div>
+  </div>
+
+  <div class="reveal" style="margin-bottom:52px;">
+    <div class="label">Our Service</div>
+    <h2 class="section-title">How we help you get your <em>Ausbildung</em> placement</h2>
+    <div class="steps">
+      <div class="step"><div class="step-left"><div class="step-num">1</div><div class="step-line"></div></div><div class="step-body"><h4>Profile Assessment &amp; Trade Selection</h4><p>We evaluate your education, interests, German level, and career goals — and recommend the most suitable Ausbildung trades for your profile.</p></div></div>
+      <div class="step"><div class="step-left"><div class="step-num">2</div><div class="step-line"></div></div><div class="step-body"><h4>German Language Planning</h4><p>A personalised German learning roadmap — recommending the right resources, institutes, and timeline to reach your target level before applying.</p></div></div>
+      <div class="step"><div class="step-left"><div class="step-num">3</div><div class="step-line"></div></div><div class="step-body"><h4>Application &amp; Company Search</h4><p>Professional German CV and motivation letter, identifying companies that offer Ausbildung to international applicants, and supporting your application submissions.</p></div></div>
+      <div class="step"><div class="step-left"><div class="step-num">4</div><div class="step-line"></div></div><div class="step-body"><h4>Visa &amp; Pre-Departure Support</h4><p>Guide you through the Ausbildung visa application, blocked account (if required), and everything you need before flying to Germany.</p></div></div>
+    </div>
+  </div>
+
+  <div class="reveal" style="margin-bottom:20px;">
+    <div class="label">Common Questions</div>
+    <h2 class="section-title" style="margin-bottom:20px;">Ausbildung <em>FAQ</em></h2>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Do I need a bachelor's degree for Ausbildung?<span class="faq-arrow">▼</span></div><div class="faq-a">No — Ausbildung is a vocational program, not university education. You only need to have completed 10th or 12th grade (trade-dependent). It is specifically designed as an alternative to university.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">How much will I earn during Ausbildung?<span class="faq-arrow">▼</span></div><div class="faq-a">Training allowances typically range from €600–€1,200 per month depending on the trade and company. Healthcare and IT trades tend to pay more. The allowance also increases each year of your training.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Can I stay in Germany after completing Ausbildung?<span class="faq-arrow">▼</span></div><div class="faq-a">Yes! After completing Ausbildung, you receive a job-seeker visa extension to find employment in your trade. If your company offers you a full-time job, you can directly switch to a work permit. After several years of work, you can apply for permanent residency.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Is German language really necessary?<span class="faq-arrow">▼</span></div><div class="faq-a">Yes — German is essential. Vocational school classes are conducted entirely in German, and you will be working in a German environment daily. We recommend reaching B1 level before applying, and ideally B2 for technical trades.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">How long does Ausbildung take?<span class="faq-arrow">▼</span></div><div class="faq-a">Most Ausbildung programs last 2 to 3.5 years depending on the trade. Healthcare nursing is 3 years, IT trades are typically 3 years, while some hospitality trades can be completed in 2 years.</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="cta-banner reveal">
+  <h2>Ready to start your Ausbildung journey?</h2>
+  <p>Book a free consultation with Next Career Steps. We'll evaluate your profile, suggest the right trade, and create your personalised Ausbildung roadmap.</p>
+  <a href="contact.html" class="btn btn-white">Book Free Consultation →</a>
+</div>
+
+<footer>
+  <div class="footer-grid container" style="max-width:1200px;">
+    <div><div class="footer-brand-logo"><img src="logo.png" alt="">Next<span>Career Steps</span></div><p class="footer-tagline">Helping Indian students build global careers through quality education in Germany.</p></div>
+    <div class="footer-col"><h4>Services</h4><a href="ausbildung.html">Ausbildung in Germany</a><a href="bachelors.html">Bachelors in Germany</a><a href="masters.html">Masters in Germany</a></div>
+    <div class="footer-col"><h4>Company</h4><a href="about.html">About Us</a><a href="contact.html">Contact</a></div>
+  </div>
+  <div class="container footer-bottom" style="max-width:1200px;"><span>© 2026 Next Career Steps. All rights reserved.</span></div>
+</footer>
+<script src="shared.js"></script>
+</body>
+</html>
